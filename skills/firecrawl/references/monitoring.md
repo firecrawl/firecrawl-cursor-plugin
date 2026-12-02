@@ -16,7 +16,9 @@ Use only notification destinations the user has supplied or authorized.
 - `firecrawl_monitor_run` starts an immediate check.
 - `firecrawl_monitor_checks` lists recorded checks for a monitor.
 - `firecrawl_monitor_check` retrieves one check's result or diff using the
-  identifiers returned by the service.
+  identifiers returned by the service. It returns one page at a time; when the
+  result reports more pages, page through them with `skip` and `limit` before
+  summarizing changes.
 - `firecrawl_monitor_delete` removes the monitor the user asked to remove.
 
 Do not create a duplicate when updating or checking an existing monitor. An
