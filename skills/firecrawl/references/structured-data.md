@@ -56,7 +56,10 @@ unmet need or failed execution `bad`. When no provider covered the site, add
 `providerFeedback` with `name` (the website or the provider you needed),
 `issue: "missing_provider"`, and `why`, and rate `bad`. Add
 `providerFeedback` or `capabilityFeedback` for specific gaps or errors; use
-discovered names for existing providers and capabilities. See
+discovered names for existing providers and capabilities. Both are arrays:
+`providerFeedback: [{name, issue, why}]` and
+`capabilityFeedback: [{name, provider, issue, why, requestedFunctionality?}]`,
+where every capability entry names its `provider`. See
 [feedback](feedback.md) for when to send it and opt-outs.
 
 ## Research jobs

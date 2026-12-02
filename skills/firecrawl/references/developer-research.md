@@ -8,8 +8,9 @@ a prerequisite.
 
 Use `firecrawl_developer_search` for library behavior, API contracts, error
 messages, known bugs, and implementation examples in indexed public repositories
-and documentation. Include the library, version, and exact error or symbol when
-known. Read the returned matched passages and their source URLs.
+and documentation. Include the library, version, and error or symbol when known;
+remove credentials, tokens and proprietary source code from errors and queries
+before sending them. Read the returned matched passages and their source URLs.
 
 Distinguish official documentation from issues, proposals, and merged pull
 requests. A merged fix does not establish that it shipped in the user's version.
