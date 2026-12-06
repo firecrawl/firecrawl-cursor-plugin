@@ -55,8 +55,9 @@ searches and page reads, choose the operation below directly.
 - **Read many known URLs:** call `firecrawl_scrape` per URL with the same
   options. See [site collection](references/site-collection.md).
 - **Use Alexandria providers:** for structured records, inspect a matching
-  capability with `alexandria_library_search` when its contract is not already
-  available, then execute it through `alexandria_library_read`. See
+  capability with `alexandria_library_search`, sending one shell command as
+  `{"command": "grep -ril \"<term>\" /library | head -20"}`, when its contract
+  is not already available, then execute it through `alexandria_library_read`. See
   [structured data](references/structured-data.md) for discovery and execution.
 - **Find or enrich people and companies:** `people_company_search` finds
   people or companies by filters such as title, employer, location, industry
