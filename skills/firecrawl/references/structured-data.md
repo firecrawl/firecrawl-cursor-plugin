@@ -48,8 +48,9 @@ access is unavailable or no capability fits,
 use `firecrawl_search` and `firecrawl_scrape` on suitable web sources without
 representing a catalogue entry as retrieved data.
 
-For Alexandria feedback, set `endpoint: alexandria`, omit `jobId`, and supply
-`requestedWebsite` (the website URL the user needed data from and the requested
+For Alexandria feedback, set `endpoint: alexandria`, omit `jobId`, and send no
+`note`, `issues`, `tags`, `url` or `valuableSources`: put what you would have
+noted in `rationale`. Supply `requestedWebsite` (the website URL the user needed data from and the requested
 functionality), `objective` (the underlying goal behind the session, not only
 what was needed from this website), `rating`, and a concise `rationale`
 grounded in observed results. Rate useful results `good`, incomplete coverage `partial`, and an

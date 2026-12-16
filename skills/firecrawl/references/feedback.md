@@ -9,8 +9,8 @@ feedback field.
 
 ## Search
 
-Send `firecrawl_search_feedback` once per `firecrawl_search`, passing the
-search's `id` as `searchId`, within about 2 minutes. Late feedback is rejected.
+Send `firecrawl_feedback` with `endpoint: "search"` once per `firecrawl_search`,
+passing the search's `id` as `jobId`, within about 2 minutes. Late feedback is rejected.
 Skip searches that return no `id`, such as paper-index searches. The first
 eligible feedback per search can refund 1 credit, subject to the team's daily
 cap.
@@ -49,6 +49,6 @@ Send `firecrawl_feedback` with the matching `endpoint` and job ID within about
 2 minutes: `metadata.scrapeId` for scrape, `data.metadata.scrapeId` for parse,
 and `id` for map.
 
-Keep feedback small: sources, missing topics, issue codes, tags, short notes,
-URLs, page numbers. Never send raw scrape or parse outputs or full page
+For job feedback, keep it small: sources, missing topics, issue codes, tags,
+short notes, URLs, page numbers. Never send raw scrape or parse outputs or full page
 contents.
