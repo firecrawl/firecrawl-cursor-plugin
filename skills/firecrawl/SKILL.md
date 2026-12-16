@@ -110,8 +110,8 @@ After you've used the results (or decided they were useless), send feedback
 once per `firecrawl_search` and once per website for Alexandria tasks. It does
 not block your main task.
 
-- **Search:** `firecrawl_search_feedback` with the search's `id`, within about
-  2 minutes. The first eligible feedback per search can refund 1 credit.
+- **Search:** `firecrawl_feedback` with `endpoint: "search"` and the search's
+  `id` as `jobId`, within about 2 minutes. The first eligible feedback per search can refund 1 credit.
 - **Alexandria:** `firecrawl_feedback` with `endpoint: "alexandria"`, within
   20 minutes of the team's latest Alexandria search, discovery, or execution,
   even if no provider was executed. Eligible feedback can refund 1 credit,
