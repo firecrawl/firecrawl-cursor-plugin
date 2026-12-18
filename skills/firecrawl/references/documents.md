@@ -7,8 +7,7 @@ The hosted MCP server cannot read the user's filesystem directly:
 
 1. Call `firecrawl_parse` with `filePath` to receive upload instructions.
 2. Upload the file's bytes using the returned method, URL, headers, and form
-   fields through a file-transfer capability available in the host. The returned
-   upload command handles these details when a local shell is available.
+   fields through a file-transfer capability available in the host.
 3. Call `firecrawl_parse` with the returned `uploadRef` and requested output
    options. Do not send `filePath` and `uploadRef` together.
 
